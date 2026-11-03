@@ -4,8 +4,9 @@ import { get, getAsObject } from "@mindful-web/object-path";
 import defaultValue from "@mindful-web/marko-core/utils/default-value";
 import queryFragment from "@science-medicine-group/package-common/graphql/fragments/content-list";
 import buildLinkUrl from '@science-medicine-group/package-common/utils/build-link-url';
+import contentUrl from "@mindful-web/marko-newsletters/utils/content-url";
 
-$ const { config, req, emailProvider } = out.global;
+$ const { config, req, newsletterDate, emailProvider } = out.global;
 
 $ const newsletter = getAsObject(input, "newsletter");
 $ const { sectionName, date } = input;
@@ -64,7 +65,7 @@ $ const imgLinkStyles = {
                       attrs={ border: 0, width: 580, align: "center", vspace: 5, style: imgStyles }
                     >
                       <@link
-                        href=buildLinkUrl(content.siteContext.url, { utm_campaign, utm_source }, emailProvider)
+                        href=buildLinkUrl(contentUrl(content.siteContext.url, date || newsletterDate), { utm_campaign, utm_source }, emailProvider)
                         target="_blank"
                         attrs={ style: imgLinkStyles }
                       />
