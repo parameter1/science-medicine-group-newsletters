@@ -9,7 +9,8 @@
     "account": "science-medicine-group",
     "tenant": "all",
     "stack": "virgon",
-    "deploy": true
+    "deploy": true,
+    "graphqlApi": "mindful/websites"
   },
   "scripts": {
     "build": "yarn compile",
