@@ -33,9 +33,14 @@ x-env-tauron: &env-tauron
   <<: *env
   GRAPHQL_URI: ${GRAPHQL_URI-https://graphql.tauron.mindful-web.parameter1.com}
 
+# The tenant's GraphQL API is set in code: `newsletter.graphqlApi` in its package.json
+# (`mindful/websites`). In development that resolves to the public
+# https://apis.mindfulcms.com/graphql/website; deployed, to the internal host.
+# GRAPHQL_URI overrides it in development only, e.g. the legacy API:
+# GRAPHQL_URI=https://graphql.virgon.mindful-web.parameter1.com
 x-env-virgon: &env-virgon
   <<: *env
-  GRAPHQL_URI: ${GRAPHQL_URI-https://graphql.virgon.mindful-web.parameter1.com}
+  GRAPHQL_URI: ${GRAPHQL_URI:-}
 
 services:
   terminal:
