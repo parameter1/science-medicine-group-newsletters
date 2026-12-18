@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@mindful-web/eslint": "^1.0.0",
-    "@mindful-web/marko-compiler": "^1.113.1",
+    "@mindful-web/marko-compiler": "^1.124.0",
     "lerna": "^6.5.1"
   },
   "resolutions": {

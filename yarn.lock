@@ -487,13 +487,13 @@
   dependencies:
     dayjs "^1.11.7"
 
-"@mindful-web/embedded-media@^1.115.0":
-  version "1.115.0"
-  resolved "https://registry.yarnpkg.com/@mindful-web/embedded-media/-/embedded-media-1.115.0.tgz#b67320cd6827828e8d04250adb5067ce7cc1a3b8"
-  integrity sha512-6Xp01sMVIBjUjoIKBC9DAIj5tx/pM6kFLBnxqBxLzHasqz4Uxk8G/W/WGvsA1437bw/OpXqzjVcx4+RmZBrnYg==
+"@mindful-web/embedded-media@^1.124.0":
+  version "1.124.0"
+  resolved "https://registry.yarnpkg.com/@mindful-web/embedded-media/-/embedded-media-1.124.0.tgz#75a1f4dd845273dd162262550763ae4343337fb5"
+  integrity sha512-VZ6rOCp7oJ37yRlWSBSk1Cs0hesn14QJ308CL2cLfkhzFuaMqoyGRO1PIQwZy/9IX0rvpnsLphnTZ5/V5X3NFA==
   dependencies:
     "@mindful-web/html" "^1.108.2"
-    "@mindful-web/image" "^1.113.1"
+    "@mindful-web/image" "^1.124.0"
     "@mindful-web/inflector" "^1.0.0"
     cheerio "1.0.0-rc.12"
     escape-string-regexp "^1.0.5"
@@ -511,18 +511,18 @@
     eslint-plugin-import "^2.27.5"
     eslint-plugin-vue "^9.9.0"
 
-"@mindful-web/express-apollo@^1.0.0":
-  version "1.0.0"
-  resolved "https://registry.yarnpkg.com/@mindful-web/express-apollo/-/express-apollo-1.0.0.tgz#3fbfa68ef9714175bf91c4742bacc0fdece520ea"
-  integrity sha512-oCTItr9N6A8A9LhiElIPEbU2aBkX3shMx/YPgMEuOFZrZhmLNdSAIH/vND2tgJfaw/6Q7phovhI4RibuRzq5qQ==
+"@mindful-web/express-apollo@^1.124.0":
+  version "1.124.0"
+  resolved "https://registry.yarnpkg.com/@mindful-web/express-apollo/-/express-apollo-1.124.0.tgz#0f390303dc09f48defcda3bdbc4a0c561a39a703"
+  integrity sha512-rA6TcOg1QqvDPWzbnINzuy4zFPxv6GT1T+oNPx2RmykN8bI7FDNc+a2ij5VMbbsZw9l9oSe33Sm27+7vfV0ZaA==
   dependencies:
     "@mindful-web/apollo-ssr" "^1.0.0"
-    "@mindful-web/graphql-fragment-types" "^1.0.0"
+    "@mindful-web/graphql-fragment-types" "^1.124.0"
 
-"@mindful-web/graphql-fragment-types@^1.0.0":
-  version "1.0.0"
-  resolved "https://registry.yarnpkg.com/@mindful-web/graphql-fragment-types/-/graphql-fragment-types-1.0.0.tgz#3e4a191f407444f9f9e402b19cb9de250970d3d0"
-  integrity sha512-Sg8YlMp2Uq69k6iYSLZ1vUSKvwLH+s6St679yRarRX0ng/UOAlWTdKX1YeZHG5ac9XZHySZgaZ+ujwkdHecgTg==
+"@mindful-web/graphql-fragment-types@^1.124.0":
+  version "1.124.0"
+  resolved "https://registry.yarnpkg.com/@mindful-web/graphql-fragment-types/-/graphql-fragment-types-1.124.0.tgz#cf2548764a3379b642e588f7b1a0348f5540b5ec"
+  integrity sha512-mG55TNIMYyTP/N8ggaL8ZwQaRdJ7qTCrgC6/IeAJL4xQmkm+k1tHnharWyElu+DNxSmloesVC3+DtJB7c10E9A==
   dependencies:
     node-fetch "^2.6.9"
 
@@ -535,14 +535,14 @@
     html2plaintext "^2.1.4"
     striptags "^3.2.0"
 
-"@mindful-web/image@^1.113.1":
-  version "1.113.1"
-  resolved "https://registry.yarnpkg.com/@mindful-web/image/-/image-1.113.1.tgz#7e85bc49cd8719bee252053957174b7d7dfa95a2"
-  integrity sha512-yEx8yzG/apbuHX3d4yg2KuEbezIYGtVZ69VvAM/xWCi73p0VKpqAaAbRPl4geJG7hx0L5X2zD0eMD+AuCcLinA==
+"@mindful-web/image@^1.124.0":
+  version "1.124.0"
+  resolved "https://registry.yarnpkg.com/@mindful-web/image/-/image-1.124.0.tgz#85f93021ba487e010d7de47a86445b45d278d20f"
+  integrity sha512-I1Vi0bAZY3lO9DtQd7MefYowZQKQggYdM7eopKdZ5oK2t3vEkP542/raN/osI58p4Gw04EMip1+gnn+KzgFrzQ==
   dependencies:
     "@mindful-web/html" "^1.108.2"
     "@mindful-web/inflector" "^1.0.0"
-    "@mindful-web/utils" "^1.113.1"
+    "@mindful-web/utils" "^1.124.0"
 
 "@mindful-web/inflector@^1.0.0":
   version "1.0.0"
@@ -551,28 +551,36 @@
   dependencies:
     inflected "^2.1.0"
 
-"@mindful-web/marko-compiler@^1.113.1":
-  version "1.113.1"
-  resolved "https://registry.yarnpkg.com/@mindful-web/marko-compiler/-/marko-compiler-1.113.1.tgz#d1d9906be22130b287b0a5d0172a996d5f3fb6b0"
-  integrity sha512-1RaZGG60XN/qyJ7+WHU9paWEQhz2wv+05w8k+mKBjXOTkjLZzgLDZhWkA1ghNkVWfEjCsK1ao38EUQZ3euFEsw==
+"@mindful-web/keep-alive@^1.123.0":
+  version "1.123.0"
+  resolved "https://registry.yarnpkg.com/@mindful-web/keep-alive/-/keep-alive-1.123.0.tgz#ca572b5a072ce6e49de148f7a3c4dbb3d26a0a67"
+  integrity sha512-afU5ibT8ba03qu2m8cNxTF+3izS8wG2CeThfC5AfLKXj0OLTUftofnCUse16SHSkotK47SjzJo6oYw06Y+h+rw==
   dependencies:
-    "@mindful-web/utils" "^1.113.1"
+    agentkeepalive "^4.2.1"
+    graphql "^14.7.0"
+
+"@mindful-web/marko-compiler@^1.124.0":
+  version "1.124.0"
+  resolved "https://registry.yarnpkg.com/@mindful-web/marko-compiler/-/marko-compiler-1.124.0.tgz#ea0975c57128a9463e46dc5377234fbe523f0638"
+  integrity sha512-tyvzhfOdTy4RTX8yfOraPeAGwyqp3vocdZzoGDEB7JVtVsZH/9d69TPfbO03SOkS3DLQvUiRmqXBmxSQFN6FWg==
+  dependencies:
+    "@mindful-web/utils" "^1.124.0"
     chalk "^4.1.2"
     fancy-log "^2.0.0"
     fast-glob "^3.2.12"
     marko "~4.20.0"
     minimist "^1.2.8"
 
-"@mindful-web/marko-core@^1.113.1":
-  version "1.113.1"
-  resolved "https://registry.yarnpkg.com/@mindful-web/marko-core/-/marko-core-1.113.1.tgz#690303b49b3d15894b082cd589f765aae35a0201"
-  integrity sha512-qd6K+74CkNIVe9NWyQy9fQyB9FsoXtHD5zCwv6vqXemfOZY+SZeMq82Glz4pq42xySUNsmUhAX3Z0AYKAnLItA==
+"@mindful-web/marko-core@^1.124.0":
+  version "1.124.0"
+  resolved "https://registry.yarnpkg.com/@mindful-web/marko-core/-/marko-core-1.124.0.tgz#4e58586c355ed452549d9ced08747caaec1731bd"
+  integrity sha512-b3BWvyPIy9Xr48jYmFcvgOQmKIkQPTa9egeGUpbb7fkMBX1Vkma5zT6RRq+6bmz5R0dbGsdDM0PaMCm76Yi2Ng==
   dependencies:
     "@mindful-web/dayjs" "^1.49.2"
     "@mindful-web/marko-express" "^1.70.3"
-    "@mindful-web/object-path" "^1.113.1"
-    "@mindful-web/utils" "^1.113.1"
-    "@mindful-web/web-common" "^1.113.1"
+    "@mindful-web/object-path" "^1.124.0"
+    "@mindful-web/utils" "^1.124.0"
+    "@mindful-web/web-common" "^1.124.0"
 
 "@mindful-web/marko-express@^1.70.3":
   version "1.70.3"
@@ -582,41 +590,42 @@
     marko "~4.20.0"
     pretty "^2.0.0"
 
-"@mindful-web/marko-newsletters-email-x@^1.113.1":
-  version "1.113.1"
-  resolved "https://registry.yarnpkg.com/@mindful-web/marko-newsletters-email-x/-/marko-newsletters-email-x-1.113.1.tgz#5ad20f99e2754c62b9b0221301ca5f0081d8c34c"
-  integrity sha512-oRmCRJwiO7M3DK6xMPX6XScFP5QyNXERJoZyx9CXvrDMnvSmoMUalh0z2yTowS27LcKxp6OoileeSeyelrCo/Q==
+"@mindful-web/marko-newsletters-email-x@^1.124.0":
+  version "1.124.0"
+  resolved "https://registry.yarnpkg.com/@mindful-web/marko-newsletters-email-x/-/marko-newsletters-email-x-1.124.0.tgz#a7b4de46af6754d39a16fd3fb48c9f4e93af735f"
+  integrity sha512-JHZIKJxZz6iPSing1w2arOitSTHSrtg2Fq4Jsj1q5efRth9+j1E2o+UutmcvcmCAKiMeS2Wn2QNrSeLovNgIpg==
   dependencies:
-    "@mindful-web/object-path" "^1.113.1"
-    "@mindful-web/utils" "^1.113.1"
+    "@mindful-web/object-path" "^1.124.0"
+    "@mindful-web/utils" "^1.124.0"
     moment "^2.29.1"
     node-fetch "^2.6.9"
 
-"@mindful-web/marko-newsletters-native-x@^1.113.1":
-  version "1.113.1"
-  resolved "https://registry.yarnpkg.com/@mindful-web/marko-newsletters-native-x/-/marko-newsletters-native-x-1.113.1.tgz#386eca5c4afbb97b377ea9139fba627524f85b8b"
-  integrity sha512-ZIqLvzu1h4ktP2n5tXL3OGJMONVOPWDQ2cd87/fD+SUw9iq4tWE/bpF5yTc3L0Dr+gJ832HEKP0DGjgoPyEXjA==
+"@mindful-web/marko-newsletters-native-x@^1.124.0":
+  version "1.124.0"
+  resolved "https://registry.yarnpkg.com/@mindful-web/marko-newsletters-native-x/-/marko-newsletters-native-x-1.124.0.tgz#96797d8510e3bedfe541fde265374cb1d9059163"
+  integrity sha512-RYMM/cx6ZIpW8JRudXu2oLVwjDAFd80kSfKG0EfnFKroXbGrPtLwNQ0g+3bkvfc4DMHZVh9ER0R0mWjZWK+s8Q==
   dependencies:
-    "@mindful-web/object-path" "^1.113.1"
-    "@mindful-web/utils" "^1.113.1"
+    "@mindful-web/object-path" "^1.124.0"
+    "@mindful-web/utils" "^1.124.0"
     node-fetch "^2.6.9"
 
-"@mindful-web/marko-newsletters@^1.115.0":
-  version "1.115.0"
-  resolved "https://registry.yarnpkg.com/@mindful-web/marko-newsletters/-/marko-newsletters-1.115.0.tgz#6fa4ea0cf73711ddc17492e56bab591daa40ac93"
-  integrity sha512-tgA1HNuL3v3K1iA44bsaA+MAtxqsxRaqHNn+1hP/TDLvPi0y9fbsOFTYRwOygf6KBEaz7zSnNxCtbbFKozUQ5w==
+"@mindful-web/marko-newsletters@^1.124.0":
+  version "1.124.0"
+  resolved "https://registry.yarnpkg.com/@mindful-web/marko-newsletters/-/marko-newsletters-1.124.0.tgz#b76f2ef1f28d72777b71ada85184e0d9f22dfd9f"
+  integrity sha512-KWsD68Jp8/T27Fj1BsVKVWq/F+ufDExAOwIx7M3q5/EwyJ2T4jdLwoYYOvXJaMO7KIDJvOj8lLb4iuv9wqg8dw==
   dependencies:
     "@godaddy/terminus" "^4.11.2"
-    "@mindful-web/embedded-media" "^1.115.0"
-    "@mindful-web/express-apollo" "^1.0.0"
+    "@mindful-web/embedded-media" "^1.124.0"
+    "@mindful-web/express-apollo" "^1.124.0"
     "@mindful-web/html" "^1.108.2"
-    "@mindful-web/image" "^1.113.1"
+    "@mindful-web/image" "^1.124.0"
+    "@mindful-web/keep-alive" "^1.123.0"
     "@mindful-web/marko-express" "^1.70.3"
-    "@mindful-web/marko-node-require" "^1.113.1"
-    "@mindful-web/object-path" "^1.113.1"
+    "@mindful-web/marko-node-require" "^1.124.0"
+    "@mindful-web/object-path" "^1.124.0"
     "@mindful-web/tenant-context" "^1.0.0"
-    "@mindful-web/utils" "^1.113.1"
-    "@mindful-web/web-common" "^1.113.1"
+    "@mindful-web/utils" "^1.124.0"
+    "@mindful-web/web-common" "^1.124.0"
     express "^4.18.2"
     graphql "^14.7.0"
     graphql-tag "^2.12.6"
@@ -628,65 +637,65 @@
     node-fetch "^2.6.9"
     recursive-readdir "^2.2.3"
 
-"@mindful-web/marko-node-require@^1.113.1":
-  version "1.113.1"
-  resolved "https://registry.yarnpkg.com/@mindful-web/marko-node-require/-/marko-node-require-1.113.1.tgz#c34c7edf3fe9ff6b731220117ce31c048751bde7"
-  integrity sha512-35XYPvx5nSuxKxu3Ry+cjmUXQKegDjo1ja8Wu5lx6doRuqAmekKfSYF4No1rEItvP3RL+c6gDc7YxaI9yp2QSg==
+"@mindful-web/marko-node-require@^1.124.0":
+  version "1.124.0"
+  resolved "https://registry.yarnpkg.com/@mindful-web/marko-node-require/-/marko-node-require-1.124.0.tgz#379cbab21cef839bf59b83ef0c9c2834a7c2b6db"
+  integrity sha512-8IxquQttlMZm0psFLEjfZwkxnYof0NdQ+1LtXy2K8n+3mNhstTc+JuZxsPD2pCB4YPxj5g7vgGYeNv4izbvQzw==
   dependencies:
-    "@mindful-web/marko-compiler" "^1.113.1"
+    "@mindful-web/marko-compiler" "^1.124.0"
     marko "~4.20.0"
 
-"@mindful-web/marko-web-deferred-script-loader@^1.113.1":
-  version "1.113.1"
-  resolved "https://registry.yarnpkg.com/@mindful-web/marko-web-deferred-script-loader/-/marko-web-deferred-script-loader-1.113.1.tgz#a77bd7891b882658622a4205a98fc679c22f2060"
-  integrity sha512-xKeex65tm73ZPoUJKFl8/3Pvg/65C1NybJM3acDICykYnAzYy8MT9J9r9UJHSDX1GkvGWdi5Ua7xpfhhJ0njMA==
+"@mindful-web/marko-web-deferred-script-loader@^1.124.0":
+  version "1.124.0"
+  resolved "https://registry.yarnpkg.com/@mindful-web/marko-web-deferred-script-loader/-/marko-web-deferred-script-loader-1.124.0.tgz#3fb6ede8b24f096778cd7c350f4cc0eec67033ef"
+  integrity sha512-E+d1FPfpD5NK2db97uJI0NO6PTKqu1BhUbJv+IUsFY9bXMS7BJi0Qc361p/bOnsUx2fhMFUYU9D+LBAvry+VXQ==
   dependencies:
-    "@mindful-web/object-path" "^1.113.1"
+    "@mindful-web/object-path" "^1.124.0"
 
-"@mindful-web/marko-web-gtm@^1.113.1":
-  version "1.113.1"
-  resolved "https://registry.yarnpkg.com/@mindful-web/marko-web-gtm/-/marko-web-gtm-1.113.1.tgz#d68974f04863a053d5cb5685da02b5199f7a0e0e"
-  integrity sha512-jIKgIhk4cO265A1/qnX6+E04COeb+w5GuTO37FO57KdDg8zR3omRl9lcQdnzPoV6kDZQVfN34VuaPVWXwkoMSg==
+"@mindful-web/marko-web-gtm@^1.124.0":
+  version "1.124.0"
+  resolved "https://registry.yarnpkg.com/@mindful-web/marko-web-gtm/-/marko-web-gtm-1.124.0.tgz#e25a2b4ba2d5237bf030fac0b1d51e89f535b956"
+  integrity sha512-99sN1FrJ+NTujLrCqSSSp+UCfInW+Re01LHgrisNCdyw0JCCJ5S86fhKBb7nnqxoqYrlVPxRhsY3uGRoX5i3yA==
   dependencies:
     "@mindful-web/inflector" "^1.0.0"
-    "@mindful-web/marko-web-deferred-script-loader" "^1.113.1"
-    "@mindful-web/object-path" "^1.113.1"
-    "@mindful-web/utils" "^1.113.1"
+    "@mindful-web/marko-web-deferred-script-loader" "^1.124.0"
+    "@mindful-web/object-path" "^1.124.0"
+    "@mindful-web/utils" "^1.124.0"
     graphql "^14.7.0"
     graphql-tag "^2.12.6"
 
-"@mindful-web/marko-web-native-x@^1.114.1":
-  version "1.114.1"
-  resolved "https://registry.yarnpkg.com/@mindful-web/marko-web-native-x/-/marko-web-native-x-1.114.1.tgz#13d0c2fa5ff39d7de94202a71dbc291799da081e"
-  integrity sha512-KOGdoADkVnvLTHWxxKX5Mhqdi8A9oPLpfhBtXmFpzBC2ZPaZrk5GR38KJHYjQDrqvYTW9Xv1uhyvbxCJFqtkNA==
+"@mindful-web/marko-web-native-x@^1.124.0":
+  version "1.124.0"
+  resolved "https://registry.yarnpkg.com/@mindful-web/marko-web-native-x/-/marko-web-native-x-1.124.0.tgz#9096d306189b9ce3e9f08a74f7505e40bac66e8e"
+  integrity sha512-mgg8BGqoU5Q9+wPZVXKmUJHqXsMMotlmrWHY8AEyBHmfYn4qw9O0ueKqB/5L8Gp+0JuLVoniGs3ScB1wWXeBKw==
   dependencies:
-    "@mindful-web/marko-web-deferred-script-loader" "^1.113.1"
-    "@mindful-web/marko-web-gtm" "^1.113.1"
-    "@mindful-web/marko-web-p1-events" "^1.114.1"
-    "@mindful-web/object-path" "^1.113.1"
-    "@mindful-web/utils" "^1.113.1"
-    "@mindful-web/web-common" "^1.113.1"
+    "@mindful-web/marko-web-deferred-script-loader" "^1.124.0"
+    "@mindful-web/marko-web-gtm" "^1.124.0"
+    "@mindful-web/marko-web-p1-events" "^1.124.0"
+    "@mindful-web/object-path" "^1.124.0"
+    "@mindful-web/utils" "^1.124.0"
+    "@mindful-web/web-common" "^1.124.0"
     graphql-tag "^2.12.6"
     node-fetch "^2.6.9"
 
-"@mindful-web/marko-web-p1-events@^1.114.1":
-  version "1.114.1"
-  resolved "https://registry.yarnpkg.com/@mindful-web/marko-web-p1-events/-/marko-web-p1-events-1.114.1.tgz#dea6808973f7428a49b5efde582f959c6701f6f0"
-  integrity sha512-/P1+OCctSkkjB8hZfkuXFjEUGECfvcU2Tzw1CY9ZVTATJo3W6nBJB0krZXM96k6/XLcbL3fsBHuwrAbcHsQ8GQ==
+"@mindful-web/marko-web-p1-events@^1.124.0":
+  version "1.124.0"
+  resolved "https://registry.yarnpkg.com/@mindful-web/marko-web-p1-events/-/marko-web-p1-events-1.124.0.tgz#aaf83ccf87867b6bae0e69fdf9a6f029e175aeb1"
+  integrity sha512-IUEk3v4zjGTIrqSXnaZjJgEVSPSHI8RC1IlFHHIbKDJVJZMGywSP+Rpm53wlZMRIuM76xL6eE2Eks5YNU2EG7w==
   dependencies:
     "@mindful-web/inflector" "^1.0.0"
-    "@mindful-web/marko-web-deferred-script-loader" "^1.113.1"
-    "@mindful-web/object-path" "^1.113.1"
-    "@mindful-web/utils" "^1.113.1"
+    "@mindful-web/marko-web-deferred-script-loader" "^1.124.0"
+    "@mindful-web/object-path" "^1.124.0"
+    "@mindful-web/utils" "^1.124.0"
     nanoid "^3.3.4"
 
-"@mindful-web/newsletter-cli@^1.113.1":
-  version "1.113.1"
-  resolved "https://registry.yarnpkg.com/@mindful-web/newsletter-cli/-/newsletter-cli-1.113.1.tgz#cda9f28aa418038bb2df2622d3147078903b7347"
-  integrity sha512-xSux6rCeYbTPP7IsuHeFN0ehb2cr7UA1OWeuvpq15uou+yvI1flolCa6fezl+fbCMPN//9R6S184NLmWwhhblA==
+"@mindful-web/newsletter-cli@^1.124.0":
+  version "1.124.0"
+  resolved "https://registry.yarnpkg.com/@mindful-web/newsletter-cli/-/newsletter-cli-1.124.0.tgz#87408bb7f41d7a5a1995400447f41e5728fd9612"
+  integrity sha512-96IecBIyvs8k7ZQzqh3Iwz0Ubmsy4A7d0Zi/pVwywboJbXt+hh3nU79sm9QfBFY6VFQsAp5gZIeh7uJKnrTTrA==
   dependencies:
-    "@mindful-web/marko-compiler" "^1.113.1"
-    "@mindful-web/utils" "^1.113.1"
+    "@mindful-web/marko-compiler" "^1.124.0"
+    "@mindful-web/utils" "^1.124.0"
     chalk "^4.1.2"
     chokidar "^3.5.3"
     fancy-log "^2.0.0"
@@ -694,12 +703,12 @@
     livereload "^0.9.3"
     minimist "^1.2.8"
 
-"@mindful-web/object-path@^1.113.1":
-  version "1.113.1"
-  resolved "https://registry.yarnpkg.com/@mindful-web/object-path/-/object-path-1.113.1.tgz#915db530e2d4a162aeed8ab148f9d7f8aa5934c0"
-  integrity sha512-yc9H16sfndu/qSAKZ0vPZYX5hfSs1Gv6oX9ae7F8rmn3QpoOYFvANVV3H6cNSkQMDjrrZGoiEQwfBIYczaVOtg==
+"@mindful-web/object-path@^1.124.0":
+  version "1.124.0"
+  resolved "https://registry.yarnpkg.com/@mindful-web/object-path/-/object-path-1.124.0.tgz#600813c3ac33b0c792a6ae48d08e9f5574deaade"
+  integrity sha512-p+65KaWBpur5YrqdGqE2sjeSC6iKJhZfj65/X3zZcU+MfqOODYH50t811ryqrk/wXoCI+JutdfYVJ/tevm8DlA==
   dependencies:
-    "@mindful-web/utils" "^1.113.1"
+    "@mindful-web/utils" "^1.124.0"
     object-path "^0.11.8"
 
 "@mindful-web/tenant-context@^1.0.0":
@@ -707,19 +716,19 @@
   resolved "https://registry.yarnpkg.com/@mindful-web/tenant-context/-/tenant-context-1.0.0.tgz#2c88b53b27b21fbb7f2d138a53aba7052a951b51"
   integrity sha512-kuC1DxD40PTlSE2+xUxS5bFnC65YhooE1TAM6k514bpkKyJ3P0UWx5fGT8r5s+8PMW57mTBjhL+JFPeEpis8Kw==
 
-"@mindful-web/utils@^1.113.1":
-  version "1.113.1"
-  resolved "https://registry.yarnpkg.com/@mindful-web/utils/-/utils-1.113.1.tgz#52ed552a39e81c618da74832075dfe8a8d3ffddc"
-  integrity sha512-ahhNBd9qUmsDLIWdJz1f2pfQmL5gUeUFM5ZrC63qIYpv3Ga8ju70g1wDiDmLGLnDaj08L0Cc3sv/jZeI4dOsxQ==
+"@mindful-web/utils@^1.124.0":
+  version "1.124.0"
+  resolved "https://registry.yarnpkg.com/@mindful-web/utils/-/utils-1.124.0.tgz#9cce9b4691929573b88df4fae57430e3bbab10b2"
+  integrity sha512-TFb6vm71v6g98gYam3Mddz5aMIA9HJhrdwG1EuqnlU3MlRGBFL4s0aK/WkDxVGw1nmLiVLOjLyirecGim47myQ==
 
-"@mindful-web/web-common@^1.113.1":
-  version "1.113.1"
-  resolved "https://registry.yarnpkg.com/@mindful-web/web-common/-/web-common-1.113.1.tgz#72446dffefecb38e5ac14ef5a570be7c0512735d"
-  integrity sha512-r8dkOwip14c3RGDN+7+N3+dCdW0lQuYlrY/L0fW+pmH6HQAi8ph8x/p3dYimRKkQW5PsQCQmwo4XAD34rKlGeQ==
+"@mindful-web/web-common@^1.124.0":
+  version "1.124.0"
+  resolved "https://registry.yarnpkg.com/@mindful-web/web-common/-/web-common-1.124.0.tgz#b723d7eb3700e9bef8b7f46b1edd72fd6316edf5"
+  integrity sha512-9lNAnq5ESDLiW/thmN6KPXbUPVFZjzbyYTlH/6n0qly7KJdfzhbmO4M4t+BEOPD1s8sMhOV0ZBdZdm4jwrXcSQ==
   dependencies:
     "@mindful-web/inflector" "^1.0.0"
-    "@mindful-web/object-path" "^1.113.1"
-    "@mindful-web/utils" "^1.113.1"
+    "@mindful-web/object-path" "^1.124.0"
+    "@mindful-web/utils" "^1.124.0"
     graphql "^14.7.0"
     graphql-tag "^2.12.6"
     http-errors "^1.8.1"

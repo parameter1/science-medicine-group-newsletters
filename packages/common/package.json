@@ -13,13 +13,13 @@
     "test": "yarn lint && yarn compile --no-clean"
   },
   "dependencies": {
-    "@mindful-web/marko-core": "^1.113.1",
-    "@mindful-web/marko-newsletters": "^1.115.0",
-    "@mindful-web/marko-newsletters-email-x": "^1.113.1",
-    "@mindful-web/marko-newsletters-native-x": "^1.113.1",
-    "@mindful-web/marko-web-native-x": "^1.114.1",
-    "@mindful-web/object-path": "^1.113.1",
-    "@mindful-web/utils": "^1.113.1",
+    "@mindful-web/marko-core": "^1.124.0",
+    "@mindful-web/marko-newsletters": "^1.124.0",
+    "@mindful-web/marko-newsletters-email-x": "^1.124.0",
+    "@mindful-web/marko-newsletters-native-x": "^1.124.0",
+    "@mindful-web/marko-web-native-x": "^1.124.0",
+    "@mindful-web/object-path": "^1.124.0",
+    "@mindful-web/utils": "^1.124.0",
     "graphql-tag": "^2.10.1",
     "node-fetch": "^2.6.1"
   },
